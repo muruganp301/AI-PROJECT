@@ -1,0 +1,8 @@
+{
+  "name": "DermaNature AI - Pink Edition",
+  "description": "AI-powered natural skincare analysis and remedies with a beautiful pink aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
